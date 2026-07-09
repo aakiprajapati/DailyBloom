@@ -28,11 +28,7 @@ An Admin panel (accessible via a separate login) lets content managers add, edit
 
 - Flutter / Dart
 - `audioplayers` for narration playback
-- In-memory mock data (no backend yet — data resets on app restart)
-
-## Status
-
-Functional prototype. Real audio wired in for a subset of quotes; remaining quotes marked with placeholder audio via the Admin panel toggle. Persistence (e.g. Firebase/Firestore) is planned as a future improvement.
+- In-memory mock data (no backend yet, data resets on app restart)
 
 ## Getting Started
 
